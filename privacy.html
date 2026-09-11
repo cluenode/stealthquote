@@ -98,7 +98,7 @@
       <p class="eyebrow">PRIVACY POLICY</p>
       <h1>개인정보 처리방침</h1>
       <p class="summary">StealthQuote는 계정, 광고, 분석 SDK 또는 추적 기능을 사용하지 않으며 필요한 데이터만 최소한으로 처리합니다.</p>
-      <span class="effective-date">시행일: 2026년 8월 16일</span>
+      <span class="effective-date">시행일: 2026년 9월 11일</span>
     </header>
 
     <article class="content">
@@ -118,17 +118,18 @@
         <ul>
           <li>위장 클립의 제목과 사용자가 등록한 관심 종목 코드</li>
           <li>표시 방식, 패널 동작, 단축키와 같은 앱 설정</li>
-          <li>가격·등락 조건 알림 규칙과 최근 발동 기록</li>
-          <li>성능과 요청량을 줄이기 위한 단기 시세 캐시</li>
+          <li>가격·등락 조건 알림 규칙, 중복 알림 방지 상태와 최근 발동 기록</li>
+          <li>성능과 요청량을 줄이기 위한 메모리 내 단기 시세 캐시 (앱 종료 시 삭제)</li>
         </ul>
         <p>위 정보는 사용자가 앱을 삭제하거나 관련 설정을 초기화할 때까지 기기에 남을 수 있습니다.</p>
       </section>
 
       <section>
         <h2>4. 시세 조회를 위한 외부 통신</h2>
-        <p>사용자가 위장 항목을 호버해 시세를 확인하거나 기본값이 꺼진 자동 감시를 직접 켜면 종목 코드와 시장 식별자가 Naver Finance의 시세 조회 서비스로 전송될 수 있습니다. Naver 조회가 실패하면 Yahoo Finance를 보조 제공자로 사용합니다.</p>
-        <p>이는 요청한 시세를 제공하기 위한 목적에 한하며 이름, 이메일, 클립보드 원문 또는 앱 내부 설정은 함께 전송하지 않습니다. 외부 서비스는 자체 개인정보 처리방침과 운영 정책에 따라 네트워크 요청 정보를 처리할 수 있습니다.</p>
-        <p>자동 감시는 앱이 실행 중일 때만 동작하며 장중 15분, 저전력 모드 30분, 장외 60분 간격으로 확인합니다. 앱의 펼친 시세에는 실제 응답 제공자와 제공자가 알린 지연 시간이 표시됩니다.</p>
+        <p>이름 검색 기능을 사용할 때 입력한 검색어는 검색 결과를 가져오기 위해 Naver Finance로 전송됩니다. 앱은 검색어를 별도 저장하지 않습니다. 종목·자산 심볼을 직접 입력하는 방법도 사용할 수 있습니다.</p>
+        <p>사용자가 시세를 펼치거나 새로고침·종목 검증·현재 값 확인을 요청할 때, 또는 기본값이 꺼진 자동 감시를 직접 켤 때 종목 코드와 시장 식별자가 Naver Finance 또는 Yahoo Finance로 전송됩니다. 자산 종류와 응답 성공 여부에 따라 제공자와 조회 순서가 달라집니다.</p>
+        <p>클립 제목, 알림 기준값, 클립보드 원문 또는 개인 연락처는 시세 요청에 포함하지 않습니다. 외부 서비스는 요청에 포함된 검색어·심볼과 IP 주소 등 네트워크 정보를 자체 개인정보 처리방침에 따라 처리할 수 있습니다. 이름 검색에는 개인정보나 민감한 내용을 입력하지 마세요.</p>
+        <p>자동 감시는 앱이 실행 중일 때만 동작하며 기본 확인 간격은 장중 15분, 저전력 모드 30분, 장외 최대 60분입니다. 앱의 펼친 시세에는 실제 응답 제공자와 제공자가 알린 지연 시간이 표시됩니다.</p>
       </section>
 
       <section>
@@ -153,7 +154,7 @@
 
       <section lang="en">
         <h2>English summary</h2>
-        <p>StealthQuote requires no account and includes no ads, analytics SDK, or cross-app tracking. App settings, watchlists, alert rules, and recent alert history stay on your Mac. Automatic monitoring is off by default and starts only after you explicitly enable it. When you request a quote or enable monitoring, a stock symbol and market identifier are sent to Naver Finance first and may be sent to Yahoo Finance as a fallback solely to provide quote data. Clipboard text is read only after you press an import button, parsed locally, and never sent in full. Pro purchases are processed by Apple through StoreKit.</p>
+        <p>StealthQuote requires no account and includes no ads, analytics SDK, or cross-app tracking. Settings, watchlists, alert rules, and alert history stay on your Mac; short-lived quote caches are held in memory. Name-search queries are sent to Naver Finance to retrieve search results and are not separately saved by the app. Direct symbol entry is also available. Revealing or refreshing quotes, validating symbols, requesting the current value, or explicitly enabling automatic monitoring sends symbols and market identifiers to Naver Finance or Yahoo Finance. Provider order depends on the asset and response. These providers may process query text, symbols, IP addresses, and other request information under their own policies. Clipboard text is read only after you press an import button, parsed locally, and never sent in full. Pro purchases are processed by Apple through StoreKit.</p>
       </section>
     </article>
 
